@@ -39,3 +39,6 @@ dmypy.json
 # Ignore the hidden virtualenv folder that poetry creates by default
 # if it is inside the project directory (not recommended practice for shared projects).
 .venv
+
+# Macs .DS_Store >_<
+.DS_Store
